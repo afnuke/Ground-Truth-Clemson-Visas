@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clemson University's Visa Footprint — Ground Truth</title>
+<meta name="description" content="Clemson University's visa footprint from the federal record: H-1B labor filings by worksite — Clemson main campus vs. Greenville (CU-ICAR) — plus green-card filings and student-visa counts. Built from U.S. Department of Labor disclosure files.">
+<style>
+  :root { --bg:#0e1116; --card:#161b22; --line:#2a313b; --text:#e8edf2; --muted:#9aa7b4; --accent:#f26522; --accent2:#522d80; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:Georgia,'Times New Roman',serif; line-height:1.6; }
+  .wrap { max-width:880px; margin:0 auto; padding:32px 20px 64px; }
+  header { border-bottom:3px solid var(--accent); padding-bottom:18px; margin-bottom:8px; }
+  .kicker { font-family:Helvetica,Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; font-size:12px; color:var(--accent); margin:0 0 8px; }
+  h1 { font-size:34px; line-height:1.2; margin:0 0 10px; }
+  .sub { color:var(--muted); font-size:17px; margin:0; }
+  .credit { font-family:Helvetica,Arial,sans-serif; font-size:13px; color:var(--muted); margin-top:12px; }
+  h2 { font-size:24px; margin:38px 0 10px; border-left:4px solid var(--accent); padding-left:12px; }
+  h3 { font-size:19px; margin:24px 0 6px; }
+  p { margin:10px 0; }
+  .video-slot { background:var(--card); border:1px dashed var(--line); border-radius:10px; padding:22px; text-align:center; color:var(--muted); font-family:Helvetica,Arial,sans-serif; font-size:14px; margin:22px 0 6px; }
+  table { width:100%; border-collapse:collapse; margin:14px 0; font-family:Helvetica,Arial,sans-serif; font-size:15px; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; }
+  th { background:var(--card); color:var(--text); }
+  td.num, th.num { text-align:right; }
+  .big { display:flex; flex-wrap:wrap; gap:14px; margin:18px 0; }
+  .stat { flex:1 1 200px; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; }
+  .stat .n { font-size:32px; font-weight:bold; color:var(--accent); display:block; line-height:1.1; }
+  .stat .l { font-family:Helvetica,Arial,sans-serif; font-size:13px; color:var(--muted); }
+  .callout { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent2); border-radius:8px; padding:14px 18px; margin:18px 0; }
+  .note { font-size:14.5px; color:var(--muted); }
+  ul { margin:8px 0 8px 20px; padding:0; }
+  li { margin:4px 0; }
+  footer { border-top:1px solid var(--line); margin-top:44px; padding-top:16px; font-family:Helvetica,Arial,sans-serif; font-size:13px; color:var(--muted); }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">Ground Truth · The Federal Record</p>
+  <h1>Clemson University's Visa Footprint</h1>
+  <p class="sub">Every H-1B labor filing Clemson University made in FY2024–FY2025, split by the worksite the filing itself names — the main campus in Clemson, and Greenville, home of the CU-ICAR automotive research campus. Plus the green-card track, and the student-visa counts. All of it from the government's own disclosure files.</p>
+  <p class="credit">A Bryan Lee (AFnuke) / AI collaboration · Built December 29, 2026</p>
+</header>
+
+<div class="video-slot">Explainer video — in production. It will be embedded here when it posts.</div>
+
+<h2>The headline</h2>
+<p>Before a university can hire a worker on an H-1B visa, it must file a Labor Condition Application (LCA) with the U.S. Department of Labor. Those filings are public. We pulled every Clemson University LCA in the Labor Department's disclosure files and counted them — by year, by outcome, and by the worksite printed on the form.</p>
+
+<div class="big">
+  <div class="stat"><span class="n">109</span><span class="l">LCA applications, FY2024 — 101 certified, 0 denied</span></div>
+  <div class="stat"><span class="n">103</span><span class="l">LCA applications, FY2025 — 86 certified, 0 denied</span></div>
+  <div class="stat"><span class="n">14</span><span class="l">of those filings name a Greenville worksite across the two years — 11 certified</span></div>
+</div>
+
+<table>
+  <tr><th>Fiscal year</th><th class="num">Applications</th><th class="num">Certified</th><th class="num">Certified, later withdrawn</th><th class="num">Withdrawn</th><th class="num">Denied</th></tr>
+  <tr><td>FY2024</td><td class="num">109</td><td class="num">101</td><td class="num">7</td><td class="num">1</td><td class="num">0</td></tr>
+  <tr><td>FY2025</td><td class="num">103</td><td class="num">86</td><td class="num">16</td><td class="num">1</td><td class="num">0</td></tr>
+  <tr><td>FY2026, first quarter only*</td><td class="num">8</td><td class="num">7</td><td class="num">1</td><td class="num">0</td><td class="num">0</td></tr>
+</table>
+<p class="note">*The Labor Department has not yet posted its FY2026 Q2–Q4 LCA files (checked December 29, 2026), so FY2026 shows the first quarter only and is not comparable to the full years. Clemson requested exactly one worker on every certified LCA, so certified LCAs and workers requested are the same number each year.</p>
+
+<h2>Where the jobs sit</h2>
+<table>
+  <tr><th>Worksite (as filed)</th><th class="num">FY2024 apps / certified</th><th class="num">FY2025 apps / certified</th><th class="num">FY2026 Q1 apps / certified</th></tr>
+  <tr><td>Clemson, SC — main campus</td><td class="num">81 / 77</td><td class="num">83 / 68</td><td class="num">6 / 5</td></tr>
+  <tr><td><strong>Greenville, SC</strong></td><td class="num"><strong>10 / 9</strong></td><td class="num"><strong>4 / 2</strong></td><td class="num"><strong>0 / 0</strong></td></tr>
+  <tr><td>All other worksites</td><td class="num">18 / 15</td><td class="num">16 / 16</td><td class="num">2 / 2</td></tr>
+</table>
+<p class="note">Other worksites are Clemson's extension and research presence around South Carolina — Georgetown, Charleston, Anderson, Seneca, Florence and others — plus a handful out of state. One FY2025 filing's city field literally reads "111 Brackett Hall," a campus building typed into the city box; it is counted under "other," exactly as filed.</p>
+
+<h2>The Greenville cut — the CU-ICAR number</h2>
+<p>No published source breaks Clemson's visa filings out by campus; the government files everything under one employer name. The worksite addresses on the filings themselves tell the story: of the 10 Greenville filings in FY2024, <strong>7 name the Department of Automotive Engineering</strong> — CU-ICAR, Clemson's automotive research campus in Greenville. In FY2025, all 4 Greenville filings name it.</p>
+
+<h3>FY2024 — 10 filings, 9 certified</h3>
+<ul>
+  <li>Certified job titles: Assistant Professor ×2, Associate Professor, Instructional Designer, Postdoctoral Fellow, Project Manager, Research Associate, Senior Tech Transfer Coordinator, Postdoctoral Research Associates</li>
+  <li>Median certified wage: <strong>$90,500</strong> a year (9 certified filings; range $60,000–$130,000) — higher than the main campus median of $75,000</li>
+  <li>The other three Greenville addresses: the Center for Workforce Development, the civil engineering department, and a national transportation cybersecurity center</li>
+</ul>
+
+<h3>FY2025 — 4 filings, 2 certified</h3>
+<ul>
+  <li>Certified: a Research Assistant Professor and a Postdoctoral Fellow — both classified as Electrical Engineers, Research &amp; Development</li>
+  <li>The two certified wages: $62,950 and $66,851</li>
+  <li>FY2026 first quarter: zero Greenville filings</li>
+</ul>
+<p><strong>Two-year Greenville total: 14 H-1B labor filings, 11 certified</strong> — a small, specialized research workforce, hired one filing at a time, at engineering wages.</p>
+
+<h2>Main campus, for scale</h2>
+<p>The main campus in Clemson is the volume: 81 filings in FY2024 and 83 in FY2025. The certified titles are what a research university runs on — Assistant Professor first (24 in FY2024, 21 in FY2025), then Postdoctoral Fellow (18, then 15), then Lecturer. Median certified wages: $75,000 in FY2024, $77,000 in FY2025, against ranges that run from $40,000 up to $210,000.</p>
+
+<h2>The green-card track (PERM)</h2>
+<p>PERM is the permanent labor certification — step one of most employment-based green cards. Clemson's PERM record in the same disclosure files:</p>
+<table>
+  <tr><th>Fiscal year</th><th class="num">University cases</th><th>Worksites</th><th>Detail</th></tr>
+  <tr><td>FY2024</td><td class="num">3</td><td>Clemson ×3</td><td>All certified (validity since lapsed). Offered wages $84,460–$87,000 — a Lecturer and two Assistant Professors</td></tr>
+  <tr><td>FY2025</td><td class="num">8</td><td>Clemson ×6, <strong>Greenville ×2</strong></td><td>7 certified, 1 certified-expired. Greenville: an Instructional Designer at $64,333 and a Research Engineer at $75,000</td></tr>
+  <tr><td>FY2026 (through Q2)</td><td class="num">6</td><td>Clemson ×6</td><td>All certified; median offered wage $67,990</td></tr>
+</table>
+
+<h2>The students</h2>
+<p>Separate system, separate count. Clemson enrolls <strong>2,081 international students</strong> (Open Doors 2026, 2025/26 year) — the most of any school in South Carolina — with a further <strong>343</strong> listed under Clemson University–Greenville. Statewide, the Department of Homeland Security's SEVIS system showed 7,164 active student-visa records in South Carolina in December 2026. Clemson's international students are overwhelmingly graduate students.</p>
+
+<div class="callout">
+  <h3 style="margin-top:0">A different count, kept separate on purpose</h3>
+  <p style="margin-bottom:0">USCIS — the agency that decides the actual H-1B petitions — approved <strong>86</strong> Clemson petitions in FY2024, <strong>83</strong> in FY2025, and <strong>56</strong> in FY2026 (30 new, 26 continuing; 1 denied). Petition approvals are not LCA certifications: one worker's case can generate several petitions over the years (initial, extension, amendment), so the two series measure different things and are never mixed on this page.</p>
+</div>
+
+<h2>Method, and the gap we found</h2>
+<p>Source: U.S. Department of Labor, Office of Foreign Labor Certification disclosure files, downloaded December 29, 2026. Employer filter: the exact name "Clemson University" (the only form present in the LCA files; PERM files add an all-caps variant, counted, and one "Clemson Distribution Inc." row, excluded as a different company and documented). Wages: certified filings only, annual full-time rates as filed. Worksites: the city printed on each filing, uncorrected. LCA quarterly files are per-quarter decision files, so full years are the sum of four quarters; no case number appears twice in a year. The full audit — every source file, its size, its row count, and the filtered extracts — is in the project findings.</p>
+<p><strong>The gap:</strong> several visa-tracking websites quote Clemson at 69 H-1B labor filings for FY2026. The Labor Department's own posted files, as of December 29, 2026, contain only the first quarter of FY2026 — the Q2–Q4 files return "not found" at the Department's standard addresses. The aggregator number may yet prove right when the files post; today, it cannot be re-derived from the government's own record. We publish what the record shows, labeled for exactly what it covers.</p>
+
+<footer>
+  <p>Ground Truth — Bryan Lee (AFnuke) / AI collaboration. Figures on this page come from U.S. Department of Labor OFLC disclosure files, the USCIS H-1B Employer Data Hub, the Institute of International Education's Open Doors 2026 report, and DHS SEVIS, each labeled where used. Nothing here is an estimate; where the record is incomplete, the page says so.</p>
+</footer>
+
+</div>
+</body>
+</html>
